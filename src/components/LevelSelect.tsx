@@ -47,7 +47,7 @@ export function LevelSelect({ levels, onPick, onBack }: Props) {
             >
               <div className="flex w-full items-center justify-between">
                 <span className="text-xs uppercase tracking-widest text-devil-500">Level {l.index}</span>
-                <span className="text-2xl">💀</span>
+                <span className="inline-block h-4 w-4 rotate-45 bg-devil-500" aria-hidden="true" />
               </div>
               <h2 className="text-lg text-devil-50">{l.name}</h2>
               <p className="text-[10px] uppercase tracking-widest text-devil-100/70">{l.hint}</p>
