@@ -99,4 +99,13 @@ The engine is deliberately React-free. It manages its own RAF loop, owns the can
 
 ## License
 
-The original Level Devil code is licensed under whatever the upstream repo specifies (see its `LICENSE`). This port is a clean-room reimplementation based on reading the C++ source; no original source files are included in this repo.
+MIT. See `LICENSE`.
+
+The original Level Devil C++ source is a separate project at <https://github.com/0oWoodenDooro0/LevelDevil> with its own license. This port is a clean-room reimplementation based on reading the C++ source for reference; no original source files are included in this repo.
+
+## Credits
+
+- Original game design and code: [0oWoodenDooro0](https://github.com/0oWoodenDooro0) — <https://github.com/0oWoodenDooro0/LevelDevil>
+- React + Tailwind port: clean-room reimplementation
+- Pixel font: [Press Start 2P](https://fonts.google.com/specimen/Press+Start+2P) (Google Fonts, OFL)
+- SFX: Web Audio API synthesised at runtime (no audio files in this repo)
